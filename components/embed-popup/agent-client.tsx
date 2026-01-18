@@ -125,7 +125,7 @@ function AgentClient({ appConfig }: EmbedFixedAgentClientProps) {
           translateY: popupOpen ? 0 : 8,
         }}
         transition={{
-          type: 'spring',
+          type: 'spring' as const,
           bounce: 0,
           duration: popupOpen ? 1 : 0.2,
         }}

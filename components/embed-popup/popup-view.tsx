@@ -21,7 +21,7 @@ import type { AppConfig, EmbedErrorDetails } from '@/lib/types';
 import { cn } from '@/lib/utils';
 
 const TILE_TRANSITION = {
-  type: 'spring',
+  type: 'spring' as const,
   stiffness: 675,
   damping: 75,
   mass: 1,
@@ -121,7 +121,7 @@ export const PopupView = ({
             opacity: chatOpen ? 1 : 0,
           }}
           transition={{
-            type: 'spring',
+            type: 'spring' as const,
             duration: 0.5,
             bounce: 0,
           }}

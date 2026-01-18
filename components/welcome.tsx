@@ -91,7 +91,7 @@ export default function Welcome() {
                 layoutId="tab-indicator"
                 initial={false}
                 animate={selectedTab === 'iframe' ? { left: 0 } : { left: '50%' }}
-                transition={{ duration: 0.3, type: 'spring', bounce: 0 }}
+                transition={{ duration: 0.3, type: 'spring' as const, bounce: 0 }}
                 className="bg-bgAccent/50 dark:bg-bgAccent border-primary/20 dark:border-separatorAccent absolute top-0 h-full w-1/2 rounded-lg border"
               />
               <button

@@ -38,7 +38,7 @@ export function Trigger({ error = null, popupOpen, onToggle }: TriggerProps) {
         }}
         exit={{ scale: 0 }}
         transition={{
-          type: 'spring',
+          type: 'spring' as const,
           duration: 1,
           bounce: 0.2,
         }}
